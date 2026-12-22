@@ -1,0 +1,1 @@
+.cols2{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}@media (max-width:900px){.app{grid-template-columns:minmax(0,1fr)}main.pane{padding:16px 14px 60px}main.pane .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}main.pane .kpi{padding:12px}main.pane .kpi b{font-size:18px}main.pane .tw td{white-space:nowrap}}
